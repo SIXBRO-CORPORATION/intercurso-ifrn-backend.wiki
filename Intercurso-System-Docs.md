@@ -3,17 +3,17 @@ O sistema irá servir o evento "Intercurso" do IFRN, onde realizará a gestão d
 
 ## 1. Sistema de roles principal
 ### User(Aluno):
-Ver jogos futuros, passados e acontecendo agora(Placar)
-Cadastrar times
-Pertencer a um time
-Login com SUAP
-Sistema de votação de aposta de quem vai ganhar(Jogo)
+* Ver jogos futuros, passados e acontecendo agora(Placar)
+* Cadastrar times
+* Pertencer a um time
+* Login com SUAP
+* Sistema de votação de aposta de quem vai ganhar(Jogo)
 
 ### Monitor
-Cria temporadas - Por ano, ex: "Intercurso 2025"
-Aceita solicitações/Cadastra times
-Cadastra jogos, atualiza placar e encerra
-Cria chaves de jogos
+* Cria temporadas - Por ano, ex: "Intercurso 2025"
+* Aceita solicitações/Cadastra times
+* Cadastra jogos, atualiza placar e encerra
+* Cria chaves de jogos
 
 ## 2. Abas principais do App
 - Jogos: Mostra todos os jogos dividido por categoria
