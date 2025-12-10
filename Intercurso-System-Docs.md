@@ -45,7 +45,7 @@ Monitor:
 * Filtro por modalidade
 * Consegue ver detalhes do time e editar atributos
 
-## Fluxos 
+## 3. Fluxos 
 ### Cadastrar Time - UI de Steps
 Primeiro Step:
 * Nome do time
