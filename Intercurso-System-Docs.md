@@ -21,12 +21,12 @@ O sistema irá servir o evento "Intercurso" do IFRN, onde realizará a gestão d
 - Meus times: Vê times que usuário é inscrito, monitor vê todos e gerencia.
 
 ### Jogos
-Divisão por modalidades, dentro de cada modalidade:
-Partidas da modalidade(clicáveis) -> Detalhes da partida
-Nome da modalidade(clicáveis) -> Detalhes do campeonato (permite a alteração para temporadas antigas)
-Filtro com base no dia especificado
-Cadastro -> Página para cadastrar chaveamento de modalidade (por sorteio ou manualmente) - EXCLUSIVO MONITORES
+* Divisão por modalidades, dentro de cada modalidade:
+* Partidas da modalidade(clicáveis) -> Detalhes da partida
+* Nome da modalidade(clicáveis) -> Detalhes do campeonato (permite a alteração para temporadas antigas)
+* Filtro com base no dia especificado
+* Cadastro -> Página para cadastrar chaveamento de modalidade (por sorteio ou manualmente) - EXCLUSIVO MONITORES
 
 ### Monitor
-Solicitações -> Administrar solicitações de equipes
-Manipular partida -> Filtro de partidas pelo dia (hoje) -> Seleciona partida -> Inicia partida -> Altera placar e cartões -> Finaliza partida
+* Solicitações -> Administrar solicitações de equipes
+* Manipular partida -> Filtro de partidas pelo dia (hoje) -> Seleciona partida -> Inicia partida -> Altera placar e cartões -> Finaliza partida
