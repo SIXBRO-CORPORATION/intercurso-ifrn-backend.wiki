@@ -27,7 +27,8 @@ O sistema irá servir o evento "Intercurso" do IFRN, onde realizará a gestão d
 * Filtro com base no dia especificado
 * Cadastro -> Página para cadastrar chaveamento de modalidade (por sorteio ou manualmente) - EXCLUSIVO MONITORES
 
-![Imagem do WhatsApp de 2025-12-10 à(s) 18 17 10_9e9e9ac4](https://github.com/user-attachments/assets/98836548-644d-4cde-a796-11d84e1be893)
+<img src="https://github.com/user-attachments/assets/98836548-644d-4cde-a796-11d84e1be893" width="350">
+
 
 ### Monitor
 * Solicitações -> Administrar solicitações de equipes
@@ -68,6 +69,30 @@ Terceiro Step:
 Time é cadastrado e marcado como **INATIVO** até o recebimento do alimento. Após o recebimento, o monitor poderá marcar o time como **ATIVO** manualmente
 Matrículas/CPFs o quais estejam inscritos em um time terão o campo "Atleta" como TRUE, e o time em que ele estiver será mostrado na página "Meus Times".
 
-![Imagem do WhatsApp de 2025-12-10 à(s) 18 13 56_8d1e32d0](https://github.com/user-attachments/assets/61b48566-a0cb-4509-b4eb-9a528dd04b1a)
+<img src="https://github.com/user-attachments/assets/61b48566-a0cb-4509-b4eb-9a528dd04b1a" width="350">
+
+### Cadastrar Temporada
+Cada ano do Intercurso é marcado por uma temporada que contém modalidades, partidas e times.
+Ao início de cada ano uma temporada é iniciada e os jogos ficam salvos nela.
+
+Área do monitor -> Temporadas -> Lista de temporadas -> Cadastrar Temporada
+
+#### Formulário:
+* Nome da temporada, ex: "Intercurso 2025/26"
+* Select: modalidades disponíveis na temporada
+* Data de abertura(Opcional) e editável depois
+
+Só é permitido uma temporada ativa por vez.
+
+#### Finalizar uma temporada:  
+Uma vez que a temporada for ativa, é possível finalizar ela - Fazer verificação para certeza de ação:  
+Ex: "Digite 'Finalize Intercurso 2025/26'"  
+Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> 3 pontinhos(ou algo do tipo) -> Finalizar temporada -> Modal de confirmação  
+
+#### Período de inscrição:  
+Uma vez a temporada criada é possível abrir as inscrições:
+Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> Abrir inscrições -> Modal de confirmação e seleção de período de inscrição -> Confirmar
+
+
 
 
