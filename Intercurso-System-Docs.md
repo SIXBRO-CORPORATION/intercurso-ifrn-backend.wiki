@@ -46,6 +46,28 @@ Monitor:
 * Consegue ver detalhes do time e editar atributos
 
 ## 3. Fluxos 
+### Cadastrar Temporada
+Cada ano do Intercurso é marcado por uma temporada que contém modalidades, partidas e times.
+Ao início de cada ano uma temporada é iniciada e os jogos ficam salvos nela.
+
+Área do monitor -> Temporadas -> Lista de temporadas -> Cadastrar Temporada
+
+#### Formulário:
+* Nome da temporada, ex: "Intercurso 2025/26"
+* Select: modalidades disponíveis na temporada
+* Data de abertura(Opcional) e editável depois
+
+Só é permitido uma temporada ativa por vez.
+
+#### Finalizar uma temporada:  
+Uma vez que a temporada for ativa, é possível finalizar ela - Fazer verificação para certeza de ação:  
+Ex: "Digite 'Finalize Intercurso 2025/26'"  
+Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> 3 pontinhos(ou algo do tipo) -> Finalizar temporada -> Modal de confirmação  
+
+#### Período de inscrição:  
+Uma vez a temporada criada é possível abrir as inscrições:
+Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> Abrir inscrições -> Modal de confirmação e seleção de período de inscrição -> Confirmar
+
 ### Cadastrar Time - UI de Steps
 Primeiro Step:
 * Nome do time
@@ -71,28 +93,5 @@ Matrículas/CPFs o quais estejam inscritos em um time terão o campo "Atleta" co
 
 <img src="https://github.com/user-attachments/assets/61b48566-a0cb-4509-b4eb-9a528dd04b1a" width="350">
 
-### Cadastrar Temporada
-Cada ano do Intercurso é marcado por uma temporada que contém modalidades, partidas e times.
-Ao início de cada ano uma temporada é iniciada e os jogos ficam salvos nela.
 
-Área do monitor -> Temporadas -> Lista de temporadas -> Cadastrar Temporada
-
-#### Formulário:
-* Nome da temporada, ex: "Intercurso 2025/26"
-* Select: modalidades disponíveis na temporada
-* Data de abertura(Opcional) e editável depois
-
-Só é permitido uma temporada ativa por vez.
-
-#### Finalizar uma temporada:  
-Uma vez que a temporada for ativa, é possível finalizar ela - Fazer verificação para certeza de ação:  
-Ex: "Digite 'Finalize Intercurso 2025/26'"  
-Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> 3 pontinhos(ou algo do tipo) -> Finalizar temporada -> Modal de confirmação  
-
-#### Período de inscrição:  
-Uma vez a temporada criada é possível abrir as inscrições:
-Área do monitor -> Temporadas -> Lista de temporadas -> Detalhes da temporada -> Abrir inscrições -> Modal de confirmação e seleção de período de inscrição -> Confirmar
-
-
-
-
+### Cadastrar/Sortear Chaveamento de Modalidade
