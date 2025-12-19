@@ -73,7 +73,6 @@
 - Exibir lista de modalidades da temporada atual como eixo principal
 - Cada modalidade funciona como um "campeonato" contendo seus jogos
 - Apresentar filtros de data: Hoje, Amanhã, Ontem, [Datas específicas]
-- Filtrar jogos por status temporal: Passados, Acontecendo Agora, Futuros
 - Exibir jogos da modalidade selecionada com filtro de data ativo
 
 **Estrutura de navegação:**
